@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SAP compras</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-
-    </header>
     <main class="tela_geral">
         <section class="area_principal">
+            <!-- Bloco de saudação e botões principais -->
             <section class="primera_section">
                 <div class="mensagem_inicial">
                     <img class="foto_robo" src="assets/foto_robozinho.png" alt="Foto robozinho">
@@ -19,16 +18,17 @@
                         <h1>Como posso <br>ajudar hoje?</h1>
                         <button class="botao_mensagem_inicial">Fale comigo!</button>
                     </div>
-                </div>
-
-                <div class="acoes_inicial">
-                    <button class="botao_acao_inicial">QUERO COMPRAR MATERIAL</button>
-                    <button class="botao_acao_inicial">QUERO COMPRAR SERVIÇO</button>
-                    <button class="botao_acao_inicial">CONSULTAR FLUXO DE PROCESSOS</button>
-                    <button class="botao_acao_inicial">STATUS DAS MINHAS REQUISIÇÕES</button>
-                    <button class="botao_acao_inicial">NÃO SEI AO CERTO, ME AJUDE</button>
+                    <div class="acoes_inicial">
+                        <button class="botao_acao_inicial">QUERO COMPRAR MATERIAL</button>
+                        <button class="botao_acao_inicial">QUERO COMPRAR SERVIÇO</button>
+                        <button class="botao_acao_inicial">CONSULTAR FLUXO DE PROCESSOS</button>
+                        <button class="botao_acao_inicial">STATUS DAS MINHAS REQUISIÇÕES</button>
+                        <button class="botao_acao_inicial">NÃO SEI AO CERTO, ME AJUDE</button>
+                    </div>
                 </div>
             </section>
+
+            <!-- Recomendações de produtos -->
             <section class="segunda_section">
                 <div class="texto_anuncio">
                     <h2>Baseado em suas últimas compras</h2>
@@ -37,7 +37,6 @@
                         <button class="botao_mais">&plus;</button>
                     </div>
                 </div>
-
                 <div class="area_de_produtos">
                     <div class="produto">
                         <img class="foto_produto" src="assets/shopping.webp" alt="papel sulfite">
@@ -46,15 +45,13 @@
                             <button class="botao_carrinho">&plus;</button>
                         </div>
                     </div>
-
                     <div class="produto">
-                        <img class="foto_produto" src="assets/sap logo.png" alt="logo">
+                        <img class="foto_produto" src="assets/sap logo.png" alt="Solicitar Serviço">
                         <div class="descricao_produto">
                             <p>Solicitar Serviço <br>R$ 113,45</p>
                             <button class="botao_carrinho">&plus;</button>
                         </div>
                     </div>
-
                     <div class="produto">
                         <img class="foto_produto" src="assets/grampeador.png" alt="grampeador">
                         <div class="descricao_produto">
@@ -62,7 +59,6 @@
                             <button class="botao_carrinho">&plus;</button>
                         </div>
                     </div>
-
                     <div class="produto">
                         <img class="foto_produto" src="assets/caneta.webp" alt="caneta azul">
                         <div class="descricao_produto">
@@ -70,60 +66,24 @@
                             <button class="botao_carrinho">&plus;</button>
                         </div>
                     </div>
-
                     <div class="produto">
-                        <img class="foto_produto" src="assets/lapis.jpg" alt="lapis preto">
+                        <img class="foto_produto" src="assets/lapis.png" alt="lapis preto">
                         <div class="descricao_produto">
                             <p>Lápis preto <br>R$0,60</p>
                             <button class="botao_carrinho">&plus;</button>
                         </div>
                     </div>
-
                     <div class="produto">
                         <img class="foto_produto" src="assets/caderno.webp" alt="caderno 100 folhas">
                         <div class="descricao_produto">
-                            <p>Caderno 100 folhas <br>10,40</p>
+                            <p>Caderno 100 folhas <br>R$10,40</p>
                             <button class="botao_carrinho">&plus;</button>
                         </div>
                     </div>
-
                 </div>
-        </section>
-
-            <div class="produto">
-                <img class="foto_produto" src="assets/grampeador.png" alt="grampeador">
-                    <div class="descricao_produto">
-                        <p>Grampeador <br>R$14,00</p>
-                        <button class="botao_carrinho">&plus;</button>
-                    </div>
-
-            </div>
-
-            <div class="produto">
-                <img class="foto_produto" src="assets/caneta.webp" alt="caneta azul">
-                    <div class="descricao_produto">
-                        <p>Caneta Bic Azul <br>R$1,00</p>
-                        <button class="botao_carrinho">&plus;</button>
-                    </div>
-            </div>
-
-            <div class="produto">
-                <img class="foto_produto" src="assets/lapis.jpg" alt="lapis preto">
-                    <div class="descricao_produto">
-                        <p>Lápis preto <br>R$0,60</p>
-                        <button class="botao_carrinho">&plus;</button>
-                    </div>
-            </div>
-
-            <div class="produto">
-                <img class="foto_produto" src="assets/caderno.webp" alt="caderno 100 folhas">
-                    <div class="descricao_produto">
-                        <p>Caderno 100 folhas <br>10,40</p>
-                        <button class="botao_carrinho">&plus;</button>
-                    </div>
-            </div>
-            
             </section>
+
+            <!-- Status das últimas requisições -->
             <section class="segunda_section">
                 <div class="texto_anuncio">
                     <h2>Status das últimas requisições</h2>
@@ -132,42 +92,32 @@
                         <button class="botao_mais">&plus;</button>
                     </div>
                 </div>
-
                 <div class="area_de_status">
                     <div class="pedido">
-
                         <h2>Nº Pedido <br>#12345</h2>
-
                         <div class="linha_do_tempo">
                             <div class="passo completo">
                                 <div class="circulo">✔</div>
                                 <span>Aquisição</span>
                             </div>
-
                             <div class="passo completo">
                                 <div class="circulo">✔</div>
-                                <span>Windowser</span>
+                                <span>Vendedor</span>
                             </div>
-
                             <div class="passo current">
                                 <div class="circulo">3</div>
                                 <span>Cotação</span>
                             </div>
-
                             <div class="passo">
                                 <div class="circulo">4</div>
                                 <span>PO | CR</span>
                             </div>
-
                             <div class="passo">
                                 <div class="circulo">5</div>
                                 <span>Processado</span>
                             </div>
-
                         </div>
-
                     </div>
-
                     <div class="pedido">
                         <h2>Nº Pedido <br>#12344</h2>
                         <div class="linha_do_tempo">
@@ -175,73 +125,150 @@
                                 <div class="circulo">✔</div>
                                 <span>Aquisição</span>
                             </div>
-
                             <div class="passo current">
                                 <div class="circulo">2</div>
-                                <span>Windowser</span>
+                                <span>Vendedor</span>
                             </div>
-
                             <div class="passo">
                                 <div class="circulo">3</div>
                                 <span>Cotação</span>
                             </div>
-
                             <div class="passo">
                                 <div class="circulo">4</div>
                                 <span>PO | CR</span>
                             </div>
-
                             <div class="passo">
                                 <div class="circulo">5</div>
                                 <span>Processado</span>
                             </div>
-
                         </div>
                     </div>
-
                     <div class="pedido">
-
                         <h2>Nº Pedido <br>#12363</h2>
                         <div class="linha_do_tempo">
                             <div class="passo completo">
                                 <div class="circulo">✔</div>
                                 <span>Aquisição</span>
                             </div>
-
                             <div class="passo completo">
                                 <div class="circulo">✔</div>
-                                <span>Windowser</span>
+                                <span>Vendedor</span>
                             </div>
-
                             <div class="passo current">
                                 <div class="circulo">3</div>
                                 <span>Cotação</span>
                             </div>
-
                             <div class="passo">
                                 <div class="circulo">4</div>
                                 <span>PO | CR</span>
                             </div>
-
                             <div class="passo">
                                 <div class="circulo">5</div>
                                 <span>Processado</span>
                             </div>
-
                         </div>
+                    </div>
                 </div>
             </section>
         </section>
 
-        <section class="area_secundaria">
-            <section class="section">
-
+        <!-- Coluna lateral direita -->
+        <aside class="area_secundaria">
+            <!-- Status de pedidos recentes -->
+            <section class="section status_pedidos">
+                <div class="texto_anuncio">
+                    <h2>Status de pedidos recentes</h2>
+                    <div class="texto_recomendacoes">
+                        <p>Ver todos pedidos</p>
+                        <button class="botao_mais">&plus;</button>
+                    </div>
+                </div>
+                <table class="tabela_status">
+                    <thead>
+                        <tr>
+                            <th>Nº Req.</th>
+                            <th>Data</th>
+                            <th>Valor</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>125</td>
+                            <td>20/04/2020</td>
+                            <td>R$ 1.250,00</td>
+                            <td><span class="status status-pendente">Pendente</span></td>
+                        </tr>
+                        <tr>
+                            <td>126</td>
+                            <td>20/04/2020</td>
+                            <td>R$ 1.250,00</td>
+                            <td><span class="status status-aprovado">Aprovado</span></td>
+                        </tr>
+                        <tr>
+                            <td>127</td>
+                            <td>20/04/2020</td>
+                            <td>R$ 1.250,00</td>
+                            <td><span class="status status-rejeitado">Rejeitado</span></td>
+                        </tr>
+                        <tr>
+                            <td>128</td>
+                            <td>20/04/2020</td>
+                            <td>R$ 1.250,00</td>
+                            <td><span class="status status-processado">Processado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
             </section>
-        </section>
-        
+
+            <!-- Mensagens e alertas -->
+            <section class="section mensagens_alertas">
+                <div class="texto_anuncio">
+                    <h2>Mensagens e alertas</h2>
+                    <div class="texto_recomendacoes">
+                        <p>Ver todas mensagens</p>
+                        <button class="botao_mais">&plus;</button>
+                    </div>
+                </div>
+                <ul class="lista_mensagens">
+                    <li><strong>Márcio Zoda</strong> <span>Verificar orçamento do fornecedor após</span> <span class="data">Abr 5</span></li>
+                    <li><strong>João da Silva</strong> <span>Material não foi entregue, consegue me ajudar?</span> <span class="data">Abr 5</span></li>
+                    <li><strong>Márcio Zoda</strong> <span>Pedido de compra aprovado, entrar com work</span> <span class="data">Abr 5</span></li>
+                </ul>
+            </section>
+
+            <!-- Últimas transações e pedidos -->
+            <section class="section ultimas_transacoes">
+                <div class="texto_anuncio">
+                    <h2>Últimas transações e pedidos</h2>
+                    <div class="texto_recomendacoes">
+                        <p>Ver todas transações</p>
+                        <button class="botao_mais">&plus;</button>
+                    </div>
+                </div>
+                <div class="area_de_produtos">
+                    <div class="produto">
+                        <img class="foto_produto" src="assets/shopping.webp" alt="papel sulfite">
+                        <div class="descricao_produto">
+                            <p>Papel Sulfite A4 <br>R$ 34,41</p>
+                        </div>
+                    </div>
+                    <div class="produto">
+                        <img class="foto_produto" src="assets/sap logo.png" alt="Solicitar Serviço">
+                        <div class="descricao_produto">
+                            <p>Solicitar Serviço <br>R$ 113,45</p>
+                        </div>
+                    </div>
+                    <div class="produto">
+                        <img class="foto_produto" src="assets/grampeador.png" alt="grampeador">
+                        <div class="descricao_produto">
+                            <p>Grampeador <br>R$14,00</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </aside>
     </main>
-    <footer>
-    
-    </footer>    
+    <footer></footer>
 </body>
 </html>
